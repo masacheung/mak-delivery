@@ -1,8 +1,23 @@
 const NEW_DA_NOODLES = {
-  id: 13,
   name: '牛大 NewDa Noodles',
   dishes: [
-     { id: 1329, name: '孜然炒羊肉配兩塊月牙餅 Sizzling Cumin Lamb Platter w 2 Bread', price: 20.99},
+     { id: 1334, name: '辣皮子拌麵 Signature Xinjiang Chili Noodles', price:18.99,
+        options: {
+          option1:
+            {
+              name: "Meat Types",
+              choices: ["牛 Beef", "羊 lamb",], selectedOptions: [], limit: 1
+            },
+      }},
+    { id: 1335, name: '過油肉拌麵 Signature Xinjiang Chili Noodles', price:18.99,
+        options: {
+          option1:
+            {
+              name: "Meat Types",
+              choices: ["牛 Beef", "羊 lamb",], selectedOptions: [], limit: 1
+            },
+      }},
+    { id: 1329, name: '孜然炒羊肉配兩塊月牙餅 Sizzling Cumin Lamb Platter w 2 Bread', price: 20.99},
     { id: 1333, name: '大盤雞配麵 Big Plate Chicken with Noodle', price: 29.99},
      { id: 1332, name: '水盆羊肉 Xian Style Lamb Soup', price: 16.95},
      { id: 1330, name: '孜然羊肉肉夾饃 Xian Lamb Burger', price: 6.95 },
