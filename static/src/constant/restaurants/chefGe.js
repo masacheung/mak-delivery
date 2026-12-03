@@ -59,7 +59,7 @@ const CHEF_GE = {
         { id: 6100, name: '泡椒小炒牛 Stir-fried Beef with Pickled Peppers ', price:20.99 },
         { id: 6101, name: '蔥爆牛肉 Scallion beef ', price:20.99 },
         { id: 653, name: '酸湯肥牛 Hot and Sour Beef Soup', price:20.99  },
-        { id: 6104, name: '独蒜烧肥肠 Roasted fat intestines with garlic ', price:20.99 },,
+        { id: 6104, name: '独蒜烧肥肠 Roasted fat intestines with garlic ', price:20.99 },
         { id: 631, name: '農家霸王肘 (香辣/紅燒) Braised Pork Elbow', price:25.99  },
         { id: 632, name: '蒜香辣子五花肉 Cripsy Spicy Pork Belly with Garlic', price:18.99  },
         { id: 643, name: '菠蘿咕嚕肉 Pineapple and sweet and sour sauce', price:16.99  },
