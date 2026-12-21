@@ -2,7 +2,7 @@ const MISS_FLOWER_HOTPOT = {
     id: 11,
     name: '花小娇金汤花胶鸡',
     dishes: [
-          {id: 11115,name: "感恩節套餐 4-5人份",price: 198,
+          {id: 11115,name: "聖誕套餐 4-5人份",price: 198,
             options: {
                 option1: {
                     name: "Choose 锅底 BROTH",
@@ -131,11 +131,11 @@ const MISS_FLOWER_HOTPOT = {
         "蔬菜菌菇拼盘 Vegetable & Mushroom Platter",
     ]
 },
-        { id: 112, name: "鲍鱼花胶鸡汤 Chicken soup with Fish Maw and Abalone", price: "SP",
+        { id: 112, name: "甲魚花胶鸡汤 Chicken soup with Fish Maw and Abalone", price: "SP",
             options: {
                 option1: {
                     name: "servings",
-                    choices: ["2 servings $69.99", "4 servings $109.99"],
+                    choices: ["2 servings $148.88", "4 servings $188.88"],
                     selectedOptions: [],
                     limit: 1,
                     adjustable: true
