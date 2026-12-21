@@ -2,7 +2,14 @@ const CHEF_GE = {
     id: 6,
     name: '葛师傅',
     dishes: [
-         { id: 6120, name: '葛师傅卤味拼盘', price:22.99},
+         { id: 6121, name: '葛师傅卤味拼盘（4-6人份', price:65},
+         { id: 6120, name: '葛师傅卤味拼盘（小份）', price:22.99},
+         { id: 693, name: '特色羊蝎子', price:38.99 ,
+         options: {
+            option1: {
+               name: "Spice", choices: ["中辣 Medium Spicy", "原味 Original"], selectedOptions: [], limit: 1
+            }
+        }},
          { id: 6118, name: '豆花全魚', price:38.99  },
         { id: 6118, name: '小炒牛三樣', price:28.99  },
         { id: 6119, name: '青花椒就三樣', price:28.99  },
@@ -12,13 +19,6 @@ const CHEF_GE = {
         { id: 692, name: '水煮全鱼 Spicy Whole fish in hot chill oil', price:38.99 },
         { id: 652, name: '水煮魚片（黑魚）Sizzling fish in Chilli oil(black fish)', price:22.99  },
         { id: 6116, name: '金汤椒麻鱼(黑鱼) Golfen Fish Fillet Soup', price:22.99 },
-        { id: 693, name: '羊肉鍋 Special lamb hotpot', price:38.99 ,
-         options: {
-            option1: {
-               name: "Spice", choices: ["中辣 Medium Spicy", "原味 Original"], selectedOptions: [], limit: 1
-            }
-        }},
-        
         { id: 695, name: '馋嘴牛蛙(现杀) Spicy Frog Pot with pork Intestines', price:59.99 },
         { id: 696, name: '川味走地鸡 Chicken with Szechun Pepper', price:25.99 },
         { id: 67, name: '酸辣蕨根粉 Hot & Sour Fern Root Noodle', price:7.99  },
